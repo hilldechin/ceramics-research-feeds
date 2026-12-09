@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0"><head><title>陶瓷研发文献订阅</title></head><body>
+<outline text="ESC 陶瓷研发" title="ESC 陶瓷研发" type="rss" xmlUrl="https://hilldechin.github.io/ceramics-research-feeds/esc.xml" htmlUrl="https://hilldechin.github.io/ceramics-research-feeds/"/>
+<outline text="探针卡陶瓷研发" title="探针卡陶瓷研发" type="rss" xmlUrl="https://hilldechin.github.io/ceramics-research-feeds/probe-card.xml" htmlUrl="https://hilldechin.github.io/ceramics-research-feeds/"/>
+</body></opml>
